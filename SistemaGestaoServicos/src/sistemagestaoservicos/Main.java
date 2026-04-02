@@ -4,6 +4,8 @@
  */
 package sistemagestaoservicos;
 
+import java.util.ArrayList;
+
 /**
  *
  * @author ARTHURCARDOSOPADILHA
@@ -14,7 +16,15 @@ public class Main {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        
+        ArrayList<Servico> listaDeServicos = new ArrayList<>();
+        
+        
+        
+ CorteBarba barba = new CorteBarba();
+ 
+        CorteCabelo cabelo = new CorteCabelo();
+        
     }
     
 }
