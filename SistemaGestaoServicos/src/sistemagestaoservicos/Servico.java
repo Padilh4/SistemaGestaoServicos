@@ -12,9 +12,9 @@ public abstract class Servico {
     
         public String cliente;
         public String descricao;
-        public Double precoBase;
+        public double precoBase;
         
-        abstract Double calcularPreco();
+        abstract double calcularPreco();
 
     public String getCliente() {
         return cliente;

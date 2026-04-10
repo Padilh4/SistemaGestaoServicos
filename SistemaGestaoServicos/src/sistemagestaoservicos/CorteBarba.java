@@ -9,12 +9,14 @@ package sistemagestaoservicos;
  * @author MIZAELDAROSAGIEHL
  */
 public class CorteBarba extends Servico{
-    
-    Double precoBase = 40.0;
+  public CorteBarba() {
+        this.precoBase = 20.0;
+        this.descricao = "Corte de Barba";
+    }
 
     @Override
-    Double calcularPreco() {
+    double calcularPreco() {
         throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
     }
-    
+
 }
